@@ -1,0 +1,1 @@
+Here is the full README content from earlier (I need to paste it)
